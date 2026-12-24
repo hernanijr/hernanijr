@@ -20,7 +20,7 @@
 
 ## About
 
-I'm a software engineer focused on backend development, API design, system integrations, and data-driven applications. I've worked in backend since 2018 and currently work as a Software Engineer at **Grupo Boticário**, after roles at Grupo FCamara, Loggi, Kunumi, Seedz, and Montreal Informática.
+I'm a software engineer focused on backend development, API design, system integrations, and data-driven applications. I've worked in backend since 2018 and currently work as a Software Engineer at **Grupo Boticário**, after roles at Grupo FCamara, Loggi, Kunumi, Ecobonuz, and Montreal Informática.
 
 My core stack is **Node.js**, **TypeScript**, and **NestJS**. I work across relational and NoSQL databases, build full-stack web applications when needed, and care about maintainable architecture, automated testing, observability, and reliable delivery.
 
@@ -95,5 +95,3 @@ The store defines its products, services, and business information; my contribut
 - [CV (PDF)](https://hernani.dev/downloads/hernani-junior-cv-en.pdf) · [Portuguese](https://hernani.dev/downloads/hernani-junior-cv-pt-br.pdf)
 - [LinkedIn](https://www.linkedin.com/in/hernanivieirajr/)
 - [Email](mailto:contact@hernani.dev)
-
-Open to conversations about software engineering roles and technical opportunities.
