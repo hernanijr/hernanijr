@@ -47,6 +47,14 @@ I also experiment with AI integrations in applications, including projects built
 
 ## Selected work
 
+### [Reliable Integration Worker](https://github.com/hernanijr/reliable-integration-worker)
+
+A small reference for delivering events to an unreliable external system, and the code behind my article on [reliable asynchronous integrations](https://hernani.dev/en/writing/reliable-async-integrations/):
+
+- Node.js, TypeScript, BullMQ, and Redis: idempotency, retries with backoff and jitter, a dead letter queue with replay, and correlation IDs.
+- Integration tests against a real Redis and a fake target that fails on purpose, run in GitHub Actions.
+- Known limits are listed in the README.
+
 ### [hernani.dev](https://hernani.dev/en/)
 
 My bilingual (PT-BR/EN) portfolio and technical writing site, built as a small production project:
